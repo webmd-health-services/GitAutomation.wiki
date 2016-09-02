@@ -1,0 +1,1 @@
+LibGit2 PowerShell documentation can be found at [http://get-libgit2.org](http://get-libgit2.org).
